@@ -2,6 +2,8 @@ body
 {background-image: url("img/imagens/imagem da fachada da loja.jpg");  
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
 }
 
 p{
@@ -16,13 +18,13 @@ h2{
 .login-container{
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-end;
     align-items: center;
-    padding: 60px;
+    padding: 40px;
     border-radius: 15px;
     width: 400px;
     height: 400px;
-    background-color: rgba(0, 0, 0, 0.904);
+    background-color: rgba(12, 7, 87, 0.808);
     margin: auto;
     margin-top: 100px;
     gap: 20px;
