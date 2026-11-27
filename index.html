@@ -7,9 +7,20 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <p>BEM VINDO!</p>
-    <img src="img/imagens/logo Intervisao vistoria automotiva.jpg" alt="">
+    <div class="login-container">
+        
+        <img src="img/imagens/logo intervisao.jpg" alt="Logo Intervisao">
+        
+        <h2>BEM VINDO!</h2>
 
-    
+        <p>acesse sua conta</p>
+
+        <!-- Formulário de login -->
+        <form action="login.php" method="POST">
+            <input type="text" name="username" placeholder="Usuário" required>
+            <input type="password" name="password" placeholder="Senha" required>
+            <button type="submit">Entrar</button>
+        </form>
+    </div>
 </body>
 </html>
